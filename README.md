@@ -72,6 +72,10 @@ Icertis is an AI-native contract intelligence company that turns enterprise cont
 
 Everything profiled for Icertis is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/icertis/](https://apis.io/providers/icertis/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Icertis API](https://apis.io/apis/icertis/icertis-api/) — Icertis provides contract management APIs documented on their developer portal.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -88,6 +92,8 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.icertis.com/)
+- [Documentation](https://developer.icertis.com/)
+- [Sign up](https://www.icertis.com/research/webinars/august-demo/register/)
 - [Blog](https://www.icertis.com/research/blog/)
 - [Compliance](https://trustcenter.icertis.com/)
 - [Trust centre](https://trustcenter.icertis.com/)
@@ -95,7 +101,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 13.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 12.9** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -104,7 +110,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 18.2 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 26.3 |
+| Access clarity | 25.5 |
 
 **Agent readiness 0.0** — human-only
 
@@ -129,8 +135,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.2** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/icertis/](https://apis.io/providers/icertis/).
 
