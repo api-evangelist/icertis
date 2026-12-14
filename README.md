@@ -93,7 +93,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.icertis.com/)
 - [Documentation](https://developer.icertis.com/)
+- [Pricing](https://www.icertis.com/demo/)
 - [Sign up](https://www.icertis.com/research/webinars/august-demo/register/)
+- [Support](https://help.icertis.com/login/?redirectUrl=)
 - [Blog](https://www.icertis.com/research/blog/)
 - [Compliance](https://trustcenter.icertis.com/)
 - [Trust centre](https://trustcenter.icertis.com/)
